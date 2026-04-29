@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bomberman Twist</title>
+    <meta name="description" content="A unique twist on classic Bomberman where explosions follow the player's path.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <h1>BOMBERMAN TWIST</h1>
+        <div id="ui">
+            <div id="ui-stats">
+                <span id="level">Level: 1</span>
+                <span id="score">Score: 0</span>
+                <span id="lives">Lives: 3</span>
+                <span id="status">Arrow Keys: Move | Space: Bomb</span>
+            </div>
+            <button id="restartBtn">RESTART</button>
+        </div>
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+        <!-- Battle Overlay -->
+        <div id="battle-overlay" style="display: none;">
+
+            <!-- Roulette Overlay -->
+            <div id="roulette-overlay" style="display: none;">
+                <div id="roulette-text">CLASSIC RPG</div>
+            </div>
+
+            <div id="battle-scene">
+                <img id="battle-player-sprite" src="assets/player_sprite_1777470573322.png">
+                <div id="slash-effect"></div>
+                <img id="battle-enemy-sprite" src="assets/enemy_sprite_1777470586116.png">
+            </div>
+            <div id="battle-stats">
+                <div class="stat-box player-stats">
+                    <h3>PLAYER</h3>
+                    <div id="battle-player-hp">HP: 100/100</div>
+                    <div id="battle-player-atk">ATK: 15</div>
+                    <div id="battle-player-def">DEF: 5</div>
+                </div>
+                <div class="stat-box enemy-stats">
+                    <h3>ENEMY</h3>
+                    <div id="battle-enemy-hp">HP: 100/100</div>
+                    <div id="battle-enemy-atk">ATK: 20</div>
+                </div>
+            </div>
+            <div id="battle-log">An enemy approaches!</div>
+
+            <!-- RPG ACTIONS -->
+            <div id="actions-rpg" class="battle-actions">
+                <button id="btn-attack">ATTACK</button>
+                <button id="btn-defend">DEFEND</button>
+                <button id="btn-run">RUN</button>
+            </div>
+
+            <!-- RPS ACTIONS -->
+            <div id="actions-rps" class="battle-actions" style="display: none;">
+                <button id="btn-rock">ROCK 🪨</button>
+                <button id="btn-paper">PAPER 📄</button>
+                <button id="btn-scissors">SCISSORS ✂️</button>
+            </div>
+
+            <!-- QUICK DRAW ACTIONS -->
+            <div id="actions-quickdraw" class="battle-actions" style="display: none;">
+                <button id="btn-draw"
+                    style="width: 100%; font-size: 20px; background-color: #e94560; color: white;">WAIT...</button>
+            </div>
+
+            <!-- MASH ACTIONS -->
+            <div id="actions-mash" class="battle-actions"
+                style="display: none; flex-direction: column; align-items: stretch;">
+                <div style="display:flex; justify-content:space-between; font-size:9px; color:#555; margin-bottom:4px;">
+                    <span>YOU ▶</span><span>◀ ENEMY</span>
+                </div>
+                <div id="mash-bar-container"
+                    style="width: 100%; height: 36px; background: #c0392b; border: 3px solid white; border-radius:4px; overflow:hidden; margin-bottom: 10px; position:relative;">
+                    <div id="mash-bar"
+                        style="width: 50%; height: 100%; background: linear-gradient(90deg,#27ae60,#2ecc71); transition: width 0.08s;">
+                    </div>
+                    <div
+                        style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;font-size:10px;text-shadow:1px 1px 0 #000;">
+                        VS</div>
+                </div>
+                <div style="font-weight: bold; text-align: center; color:#e94560; font-size:11px;">MASH SPACEBAR!</div>
+            </div>
+        </div>
+
+        <!-- Shop Overlay -->
+        <div id="shop-overlay" style="display:none;">
+            <div id="shop-container">
+                <h2>🏪 LEVEL SHOP</h2>
+                <p id="shop-subtitle">Spend your score before it resets!</p>
+                <div id="shop-coins">💰 Score: <span id="shop-score-display">0</span></div>
+                <div id="shop-items">
+                    <div class="shop-item" id="shop-maxhp">
+                        <div class="shop-item-icon">❤️</div>
+                        <div class="shop-item-info">
+                            <div class="shop-item-name">Max HP +25</div>
+                            <div class="shop-item-desc">Increases your battle HP</div>
+                        </div>
+                        <button class="shop-buy-btn" data-item="maxhp" data-cost="200">200 pts</button>
+                    </div>
+                    <div class="shop-item" id="shop-lives">
+                        <div class="shop-item-icon">⭐</div>
+                        <div class="shop-item-info">
+                            <div class="shop-item-name">Extra Life</div>
+                            <div class="shop-item-desc">+1 life on the map</div>
+                        </div>
+                        <button class="shop-buy-btn" data-item="lives" data-cost="300">300 pts</button>
+                    </div>
+                    <div class="shop-item" id="shop-atk">
+                        <div class="shop-item-icon">⚔️</div>
+                        <div class="shop-item-info">
+                            <div class="shop-item-name">Attack Boost</div>
+                            <div class="shop-item-desc">+10 permanent ATK</div>
+                        </div>
+                        <button class="shop-buy-btn" data-item="atk" data-cost="250">250 pts</button>
+                    </div>
+                    <div class="shop-item" id="shop-speed">
+                        <div class="shop-item-icon">⚡</div>
+                        <div class="shop-item-info">
+                            <div class="shop-item-name">Speed Boost</div>
+                            <div class="shop-item-desc">Move faster permanently</div>
+                        </div>
+                        <button class="shop-buy-btn" data-item="speed" data-cost="200">200 pts</button>
+                    </div>
+                    <div class="shop-item" id="shop-bomb">
+                        <div class="shop-item-icon">💣</div>
+                        <div class="shop-item-info">
+                            <div class="shop-item-name">Bomb Range +1</div>
+                            <div class="shop-item-desc">Bigger explosions</div>
+                        </div>
+                        <button class="shop-buy-btn" data-item="bomb" data-cost="350">350 pts</button>
+                    </div>
+                </div>
+                <button id="shop-close-btn">▶ CONTINUE TO NEXT LEVEL</button>
+            </div>
+        </div>
+
+        <!-- Boss Warning Overlay -->
+        <div id="boss-warning" style="display:none;">
+            <div id="boss-warning-text">⚠️ BOSS INCOMING ⚠️</div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameover-overlay" style="display:none;">
+            <div id="gameover-container">
+                <div id="gameover-skull">💀</div>
+                <h2 id="gameover-title">GAME OVER</h2>
+                <div id="gameover-stats">
+                    <div class="gameover-stat">
+                        <span class="gameover-stat-label">FINAL SCORE</span>
+                        <span class="gameover-stat-value" id="go-score">0</span>
+                    </div>
+                    <div class="gameover-stat">
+                        <span class="gameover-stat-label">LEVEL REACHED</span>
+                        <span class="gameover-stat-value" id="go-level">1</span>
+                    </div>
+                    <div class="gameover-stat">
+                        <span class="gameover-stat-label">HIGH SCORE</span>
+                        <span class="gameover-stat-value" id="go-highscore">0</span>
+                    </div>
+                </div>
+                <div id="go-highscore-msg" style="display:none;">🏆 NEW HIGH SCORE!</div>
+                <button id="gameover-play-again">▶ PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>

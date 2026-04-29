@@ -1,0 +1,494 @@
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:57] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] code 404, message File not found
+::ffff:127.0.0.1 - - [29/Apr/2026 14:54:58] "GET /favicon.ico HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:13] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:13] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:42] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:42] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:42] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:42] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:42] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:42] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:42] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:42] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:55:42] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] code 404, message File not found
+::ffff:127.0.0.1 - - [29/Apr/2026 14:58:57] "GET /favicon.ico HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] code 404, message File not found
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:49] "GET /favicon.ico HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:00:59] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:03:04] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:05:38] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:13] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:25] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:08:25] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:11:16] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:12] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:12] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:12] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:13] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:13] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:13] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:13] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:13] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:13] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:13:13] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:19:10] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] code 404, message File not found
+::ffff:127.0.0.1 - - [29/Apr/2026 15:26:19] "GET /favicon.ico HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:11] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:38] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:27:39] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:01] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:02] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:28:43] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:29:09] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:44] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:57] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:31:57] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:13] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:13] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:32:51] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:38:38] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:40:09] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:47] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:47] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:46:48] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:50:05] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/speed_powerup.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 15:59:09] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/speed_powerup.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] code 404, message File not found
+::ffff:127.0.0.1 - - [29/Apr/2026 16:11:23] "GET /favicon.ico HTTP/1.1" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('::ffff:127.0.0.1', 59597, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 780, in send_head
+    f = open(path, 'rb')
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/mo011/kilocode games/bomberman_twist/favicon.ico'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 725, in do_GET
+    f = self.send_head()
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 782, in send_head
+    self.send_error(HTTPStatus.NOT_FOUND, "File not found")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 540, in send_error
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::ffff:127.0.0.1 - - [29/Apr/2026 16:14:08] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:14:08] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:14:08] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:14:08] "GET /assets/speed_powerup.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:15:14] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:15:15] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:15:15] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/boss_sprite.png HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:24:41] "GET /assets/speed_powerup.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:26:10] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:26:10] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:26:10] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:26:10] "GET /assets/boss_sprite.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:29:29] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:29:30] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:29:30] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:29:30] "GET /assets/speed_powerup.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:29:30] "GET /assets/boss_sprite.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:30:36] "GET /assets/boss_sprite.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:33:46] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:33:46] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:33:46] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:33:46] "GET /assets/boss_sprite.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:33:46] "GET /assets/speed_powerup.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:33:46] code 404, message File not found
+::ffff:127.0.0.1 - - [29/Apr/2026 16:33:46] "GET /favicon.ico HTTP/1.1" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('::ffff:127.0.0.1', 60154, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 780, in send_head
+    f = open(path, 'rb')
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/mo011/kilocode games/bomberman_twist/favicon.ico'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 725, in do_GET
+    f = self.send_head()
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 782, in send_head
+    self.send_error(HTTPStatus.NOT_FOUND, "File not found")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 540, in send_error
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::ffff:127.0.0.1 - - [29/Apr/2026 16:34:05] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:34:05] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:36:01] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:36:01] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:36:01] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:36:01] "GET /assets/boss_sprite.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/boss_sprite.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:37:56] "GET /assets/speed_powerup.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:38:46] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:38:46] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:41:24] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:41:24] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:41:24] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:41:24] "GET /assets/boss_sprite.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:41:24] code 404, message File not found
+::ffff:127.0.0.1 - - [29/Apr/2026 16:41:24] "GET /favicon.ico HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/player_sprite_1777470573322.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/enemy_sprite_1777470586116.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/bomb_sprite_1777470599946.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/explosion_sprite_1777470674390.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/wall_sprite_1777470646670.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/block_sprite_1777470659704.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/grass_sprite_1777471077404.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/coin_powerup_1777472693173.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/portal_powerup_1777472676780.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/speed_powerup.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/heart_powerup_1777472661281.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:47:58] "GET /assets/boss_sprite.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:50:07] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:50:07] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:50:07] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:50:10] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:50:10] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:50:40] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:50:40] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:50:40] "GET /game.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:50:40] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:51:02] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:51:02] "GET /game.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:51:02] "GET /assets/boss_sprite.png HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:51:24] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:51:24] "GET /style.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [29/Apr/2026 16:51:24] "GET /game.js HTTP/1.1" 304 -
